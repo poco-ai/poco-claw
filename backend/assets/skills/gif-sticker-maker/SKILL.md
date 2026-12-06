@@ -67,6 +67,18 @@ python3 scripts/minimax_image.py "<prompt>" -o output/sticker_love.png --ratio 1
 > `--subject-ref` only works for person subjects (API limitation: type=character).
 > For animals/objects/logos, omit the flag and rely on text description.
 
+For a text-only sticker, choose `--model MiniMax-H3-Image` or
+`--model MiniMax-H3-Image-Highspeed`. Set `MINIMAX_API_BASE` to
+`https://api.minimax.io/v1` (global) or `https://api.minimax.cn/v1` (mainland China)
+and use the API key for that region. Choose the output encoding with the filename
+extension (PNG, JPEG, or WebP). Omit `--subject-ref` and `--seed` for H3.
+At the default 4K area, `--base64` supports one PNG or up to four JPEG/WebP images
+per request. Use URL output (the default) for larger batches of up to ten.
+
+```bash
+python3 scripts/minimax_image.py "A waving cat sticker" -o output/cat.png --model MiniMax-H3-Image
+```
+
 ### Step 2: Animate Each Image → Video
 
 **Tool**: `scripts/minimax_video.py` with `--image` flag (image-to-video mode)
