@@ -30,6 +30,7 @@ description: Core environment variables for the FastAPI backend service. Handles
 - `ANTHROPIC_API_KEY`: optional (used to auto-generate session titles; disabled when unset)
 - `ANTHROPIC_BASE_URL`: optional (custom Anthropic API endpoint/proxy; default `https://api.anthropic.com`)
 - `DEFAULT_MODEL` (default `claude-sonnet-4-20250514`; also used for session title generation)
+- Set `MINIMAX_API_KEY` and include `MiniMax-M4` in `MODEL_LIST` to offer MiniMax M4. Set `DEFAULT_MODEL=MiniMax-M4` to select it by default.
 - `MAX_UPLOAD_SIZE_MB` (default `100`)
 
 ## Local Directory Mounting

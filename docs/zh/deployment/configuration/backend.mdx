@@ -30,6 +30,7 @@ description: FastAPI Backend 服务的核心环境变量说明。负责 API、�
 - `ANTHROPIC_API_KEY`：可选（用于会话标题自动生成；未设置则禁用标题生成）
 - `ANTHROPIC_BASE_URL`：可选（自定义 Anthropic API 端点/代理；默认 `https://api.anthropic.com`）
 - `DEFAULT_MODEL`（默认 `claude-sonnet-4-20250514`；会话标题生成也会使用该模型）
+- 配置 `MINIMAX_API_KEY` 并将 `MiniMax-M4` 加入 `MODEL_LIST` 即可启用 MiniMax M4。设置 `DEFAULT_MODEL=MiniMax-M4` 可将其设为默认模型。
 - `MAX_UPLOAD_SIZE_MB`（默认 `100`）
 
 ## 本地目录挂载
