@@ -60,7 +60,10 @@ PROVIDER_SPECS: tuple[ProviderSpec, ...] = (
         default_base_url="https://api.minimaxi.com/anthropic",
         api_key_settings_fields=("minimax_api_key",),
         base_url_settings_fields=("minimax_base_url",),
-        known_models=(("MiniMax-M2.5", "MiniMax M2.5"),),
+        known_models=(
+            ("MiniMax-M2.5", "MiniMax M2.5"),
+            ("MiniMax-M4", "MiniMax M4"),
+        ),
     ),
     ProviderSpec(
         provider_id="deepseek",
